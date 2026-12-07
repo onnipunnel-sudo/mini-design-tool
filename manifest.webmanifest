@@ -1,0 +1,16 @@
+{
+  "name": "PhotoCraft",
+  "short_name": "PhotoCraft",
+  "description": "PhotoCraft — open-source photo editor (storytold/photocraft, MIT OR Apache-2.0)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#262626",
+  "theme_color": "#262626",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/photocraft-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}
